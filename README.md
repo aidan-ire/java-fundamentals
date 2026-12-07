@@ -3,7 +3,7 @@
 Short Java exercises that build up from printing and variables to classes and inheritance. Each
 topic folder has a README listing its exercises, and each exercise has its own folder with one
 program (or a class and a test driver) and a README with an example run. These come from my
-first-year programming modules (CS161 and CS162).
+first-year programming modules.
 
 | Topic | Exercises | What it covers |
 |---|---|---|

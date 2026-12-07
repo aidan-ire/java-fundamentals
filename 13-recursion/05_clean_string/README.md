@@ -17,6 +17,6 @@ Cleaned: "helloworld"
 ```
 
 ```
-Please input a string: CS162 -- Lab 4: Recursion!
-Cleaned: "cslabrecursion"
+Please input a string: Week 4 -- Lab: Recursion!
+Cleaned: "weeklabrecursion"
 ```
